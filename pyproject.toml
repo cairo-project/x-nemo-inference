@@ -9,7 +9,7 @@ description = "X-Nemo: Cross-identity motion transfer for face reenactment"
 requires-python = ">=3.10"
 dependencies = [
     "accelerate==0.27.2",
-    "av==11.0.0",
+    "av>=11.0.0",
     "decord==0.6.0",
     "diffusers==0.26.3",
     "einops==0.8.1",
