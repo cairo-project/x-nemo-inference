@@ -14,7 +14,7 @@ dependencies = [
     "diffusers>=0.26.3",
     "einops>=0.8.1",
     "ffmpeg-python>=0.2.0",
-    "mediapipe>=0.10.11",
+    "mediapipe==0.10.11",
     "numpy>=1.26.3",
     "omegaconf>=2.3.0",
     "opencv-contrib-python>=4.9.0",
